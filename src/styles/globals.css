@@ -1,0 +1,82 @@
+/* ─────────────────────────────────────────────────────────────────────────────
+   DSP – Éphéméride Quotidienne · globals.css
+   Styles globaux de l'application
+   ───────────────────────────────────────────────────────────────────────────── */
+
+/* ── Variables CSS globales ── */
+:root {
+  --color-cream:      #FAF7F0;
+  --color-beige:      #F0EAD6;
+  --color-blue-night: #1A2B4A;
+  --color-blue-mid:   #2D4A7A;
+  --color-sage:       #6B8E6B;
+  --color-gold:       #C8A96E;
+  --color-gold-dark:  #B8860B;
+  --color-red:        #C0392B;
+  --color-text:       #2C2C2C;
+  --color-text-light: #6B6B6B;
+  --color-border:     #D4C8A8;
+
+  --font-serif: 'Cambria', 'Georgia', 'Times New Roman', serif;
+  --font-sans:  -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, sans-serif;
+}
+
+/* ── Reset minimal ── */
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #EDEBE3;
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* ── Scrollbar discrète ── */
+::-webkit-scrollbar        { width: 6px; height: 6px; }
+::-webkit-scrollbar-track  { background: var(--color-beige); }
+::-webkit-scrollbar-thumb  { background: var(--color-gold); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-gold-dark); }
+
+/* ── Styles d'impression ── */
+@media print {
+  body { background: white; }
+  .no-print { display: none !important; }
+  .ephemeris-page {
+    width: 297mm !important;
+    height: 210mm !important;
+    page-break-after: always;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  @page {
+    size: A4 landscape;
+    margin: 0;
+  }
+}
+
+/* ── Animations ── */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in { animation: fadeIn 0.4s ease forwards; }
+
+/* ── Utilitaires ── */
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+  border: 0;
+}

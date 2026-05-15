@@ -1,0 +1,33 @@
+{
+  "name": "dsp-ephemeride-quotidienne",
+  "version": "0.1.0",
+  "description": "DSP – Éphéméride Quotidienne : générateur d'orientations journalières pour juristes et avocats (15 mai → 7 sept. 2026)",
+  "private": true,
+  "author": "DSP Project",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit",
+    "test": "ts-node --project tsconfig.test.json src/lib/tests/test-suite.ts"
+  },
+  "dependencies": {
+    "date-fns": "^3.6.0",
+    "next": "^14.2.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.11",
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.0",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "^14.2.3",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

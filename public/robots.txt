@@ -1,0 +1,5 @@
+# DSP – Éphéméride Quotidienne
+User-agent: *
+Allow: /
+
+Sitemap: https://votre-domaine.vercel.app/sitemap.xml
